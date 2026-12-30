@@ -2,7 +2,15 @@
 
 Fight through Pier 6, board the Wayfarer and follow the evacuation route to Winter Garden in this four-chapter first-person zombie shooter.
 
-**[Download Last Bell 0.10.0 for macOS (77 MB ZIP)](https://github.com/andycode1/last-bell-downloads/releases/download/v0.10.0/Last-Bell-0.10.0-macOS-universal.zip)** · [Release notes and SHA-256](https://github.com/andycode1/last-bell-downloads/releases/tag/v0.10.0)
+**[Download Windows x64 preview (56 MB ZIP)](https://github.com/andycode1/last-bell-downloads/releases/download/v0.10.0/Last-Bell-0.10.0-Windows-x64.zip)** · **[Download Last Bell 0.10.0 for macOS (77 MB ZIP)](https://github.com/andycode1/last-bell-downloads/releases/download/v0.10.0/Last-Bell-0.10.0-macOS-universal.zip)** · [Release notes and SHA-256](https://github.com/andycode1/last-bell-downloads/releases/tag/v0.10.0)
+
+### Windows
+
+Right-click the ZIP, select **Extract All**, then open **Last Bell.exe** in the extracted folder. Keep **Last Bell.pck** beside the executable. Press **Enter** to start or **C** for controls.
+
+This unsigned preview targets 64-bit Intel and AMD PCs. The game data was tested on macOS. The executable has yet to be tested on Windows.
+
+### macOS
 
 For Apple silicon and Intel Macs with Metal support. No Godot installation or GitHub account required.
 
